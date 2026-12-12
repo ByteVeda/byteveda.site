@@ -181,20 +181,157 @@
     "mentionsByteveda": true
   },
   {
-    "id": "devto:66c57598ce93",
+    "id": "mastodon:7e04635b65f4",
+    "kind": "article",
+    "source": "mastodon",
+    "title": "✨️ €3,000 in donations so far! ✨️ 🟩🟩🟩⬜️⬜️⬜️⬜️⬜️⬜️⬜️ 12% We're making progress towards our 2027 funding goal! Help us ma…",
+    "url": "https://floss.social/@kdenlive/117771417647912274",
+    "excerpt": "✨️ €3,000 in donations so far! ✨️ 🟩🟩🟩⬜️⬜️⬜️⬜️⬜️⬜️⬜️ 12% We're making progress towards our 2027 funding goal! Help us make long-awaited features a reality and shape the future of # Kdenlive . Every co…",
+    "author": "Kdenlive",
+    "publishedAt": "2026-12-12T04:20:19.000Z",
+    "score": 7,
+    "tags": [
+      "kdenlive",
+      "kde",
+      "videoediting",
+      "floss",
+      "linux"
+    ],
+    "labels": [],
+    "mentionsByteveda": false
+  },
+  {
+    "id": "mastodon:78f34ef17fe7",
+    "kind": "article",
+    "source": "mastodon",
+    "title": "Looking for tutorials on how to use huggingface data and models to build your own embeddings and deep neural networks u…",
+    "url": "https://mstdn.social/@JorisMeys/117769289030338149",
+    "excerpt": "Looking for tutorials on how to use huggingface data and models to build your own embeddings and deep neural networks using # Python . Found some, but either way too basic or AI slop. I want to get s…",
+    "author": "Joris Meys",
+    "publishedAt": "2026-12-11T19:18:59.000Z",
+    "score": 7,
+    "tags": [
+      "python",
+      "askfedi",
+      "machinelearning",
+      "neuralnetworks",
+      "huggingface"
+    ],
+    "labels": [
+      "python",
+      "ml"
+    ],
+    "mentionsByteveda": false
+  },
+  {
+    "id": "mastodon:5c49ee31ac96",
+    "kind": "article",
+    "source": "mastodon",
+    "title": "Add Ch'ti by XNinety9 · Pull Request #85 · bnjbvr/rouille",
+    "url": "https://github.com/bnjbvr/rouille/pull/85",
+    "excerpt": "Bin, rouille was too posh for us in the Nord, so here's chrouille: Rust in Ch'ti, with vlà, autremint, Ptête, mindiu! and a few fricadelles. Merci for the original joke!",
+    "author": "bnjbvr 🥐",
+    "publishedAt": "2026-12-11T17:35:15.000Z",
+    "score": 15,
+    "tags": [
+      "rouillelangue",
+      "rouille",
+      "rust",
+      "rustlang"
+    ],
+    "labels": [
+      "rust"
+    ],
+    "mentionsByteveda": false
+  },
+  {
+    "id": "lobsters:9954bac63a3e",
+    "kind": "article",
+    "source": "lobsters",
+    "title": "A Statement from Cryptography Researchers",
+    "url": "https://cryptography-letter.ai/",
+    "excerpt": "23 points · ai, cryptography",
+    "author": "connorboyle",
+    "publishedAt": "2026-12-11T11:05:35.950-06:00",
+    "score": 23,
+    "tags": [
+      "ai",
+      "cryptography"
+    ],
+    "labels": [
+      "ai"
+    ],
+    "mentionsByteveda": false
+  },
+  {
+    "id": "rss:Stack Overflow Blog:08a2a0b9c1d1",
+    "kind": "article",
+    "source": "rss",
+    "title": "Dispatches from O&#x27;Reilly: The interfaces are arriving",
+    "url": "https://stackoverflow.blog/2026/12/11/dispatches-from-o-reilly-the-interfaces-are-arriving/",
+    "excerpt": "What agent interoperability standards change.",
+    "author": "Tommy Tran",
+    "publishedAt": "2026-12-11T16:26:38.000Z",
+    "score": 0,
+    "tags": [
+      "Stack Overflow Blog"
+    ],
+    "labels": [],
+    "mentionsByteveda": false
+  },
+  {
+    "id": "devto:218d7a598861",
     "kind": "article",
     "source": "devto",
-    "title": "I'm Not on the DEV Team. I Still Debugged Their Missing Badges From Public Code. (And My First Test Was Wrong.)",
-    "url": "https://dev.to/dj29/im-not-on-the-dev-team-i-still-debugged-their-missing-badges-from-public-code-and-my-first-test-18oo",
-    "excerpt": "I’m not on the DEV team. I don’t have an admin panel, production database access, or internal Slack....",
-    "author": "Dhruv Jani",
-    "publishedAt": "2026-10-24T18:12:54Z",
-    "score": 36,
+    "title": "The Research Colony: Pheromones, Genomes, and Negative Memory",
+    "url": "https://dev.to/necoz/the-research-colony-pheromones-genomes-and-negative-memory-1p2j",
+    "excerpt": "👋 Hey Necoz! This is my first post here, and I’m really happy to join you 💚 LLMs can generate...",
+    "author": "Pavel Kazantsev 💎",
+    "publishedAt": "2026-12-11T16:20:24Z",
+    "score": 30,
+    "tags": [
+      "ai",
+      "python",
+      "testing",
+      "architecture"
+    ],
+    "labels": [
+      "ai",
+      "python"
+    ],
+    "mentionsByteveda": false
+  },
+  {
+    "id": "lobsters:3c97cb551079",
+    "kind": "article",
+    "source": "lobsters",
+    "title": "Why write engineering blog posts?",
+    "url": "https://writethatblog.substack.com/p/why-write-engineering-blog-posts",
+    "excerpt": "25 points · practices",
+    "author": "typesanitizer",
+    "publishedAt": "2026-12-11T07:12:56.852-06:00",
+    "score": 25,
+    "tags": [
+      "practices"
+    ],
+    "labels": [],
+    "mentionsByteveda": false
+  },
+  {
+    "id": "devto:1ccbae3e9e47",
+    "kind": "article",
+    "source": "devto",
+    "title": "100% Green Tests, 0% Ready for Real Code",
+    "url": "https://dev.to/necoz/my-tests-were-100-green-then-a-stranger-ran-my-cli-on-a-real-repo-4nfb",
+    "excerpt": "72 passing tests felt pretty safe. That was the exact moment I should have started worrying. ...",
+    "author": "CatNight A",
+    "publishedAt": "2026-12-11T13:07:12Z",
+    "score": 43,
     "tags": [
       "opensource",
-      "ruby",
-      "rails",
-      "testing"
+      "testing",
+      "showdev",
+      "productivity"
     ],
     "labels": [
       "opensource"
@@ -202,35 +339,17 @@
     "mentionsByteveda": false
   },
   {
-    "id": "lobsters:9de19af0ea03",
+    "id": "lobsters:da7681e85580",
     "kind": "article",
     "source": "lobsters",
-    "title": "Bringing uv and ty together",
-    "url": "https://astral.sh/blog/uv-ty-integration",
-    "excerpt": "38 points · python",
-    "author": "uds",
-    "publishedAt": "2026-10-24T10:27:34.811-05:00",
-    "score": 38,
+    "title": "Servo 0.9.0 (or November in Servo)",
+    "url": "https://servo.org/blog/2026/12/11/servo-0.9.0-release/",
+    "excerpt": "65 points · browsers, release, rust",
+    "author": "joshsharp",
+    "publishedAt": "2026-12-11T05:58:35.709-06:00",
+    "score": 65,
     "tags": [
-      "python"
-    ],
-    "labels": [
-      "python"
-    ],
-    "mentionsByteveda": false
-  },
-  {
-    "id": "lobsters:1862f4451ecf",
-    "kind": "article",
-    "source": "lobsters",
-    "title": "Wild version 0.11.0 released",
-    "url": "https://github.com/wild-linker/wild/releases/tag/0.11.0",
-    "excerpt": "34 points · mac, release, rust",
-    "author": "patchunwrap",
-    "publishedAt": "2026-10-24T05:11:35.679-05:00",
-    "score": 34,
-    "tags": [
-      "mac",
+      "browsers",
       "release",
       "rust"
     ],
@@ -240,153 +359,15 @@
     "mentionsByteveda": false
   },
   {
-    "id": "rss:Hugging Face:d5dfb55b0129",
-    "kind": "article",
-    "source": "rss",
-    "title": "LitPivot: Developing research ideas through dynamic contextualization within the literature landscape",
-    "url": "https://huggingface.co/blog/allenai/litpivot",
-    "excerpt": null,
-    "author": "Hugging Face",
-    "publishedAt": "2026-10-23T16:15:50.000Z",
-    "score": 0,
-    "tags": [
-      "Hugging Face"
-    ],
-    "labels": [
-      "ai",
-      "ml"
-    ],
-    "mentionsByteveda": false
-  },
-  {
-    "id": "devto:41fa8542b2fc",
-    "kind": "article",
-    "source": "devto",
-    "title": "Availazy: Gemma 4 forgot to cancel Thursday. A keyword list didn’t.",
-    "url": "https://dev.to/bipul_chamoli_09b5f0cc719/availazy-gemma-4-reads-the-volunteer-group-chat-on-my-laptop-python-does-the-dates-and-i-just-1nm8",
-    "excerpt": "This is a submission for the Hacktoberfest Open-Source AI Challenge Week 3: Slow and Steady 🦥...",
-    "author": "Bipul Chamoli",
-    "publishedAt": "2026-10-23T15:19:32Z",
-    "score": 26,
-    "tags": [
-      "gemma",
-      "devchallenge",
-      "hf26challenge",
-      "opensource"
-    ],
-    "labels": [
-      "opensource"
-    ],
-    "mentionsByteveda": false
-  },
-  {
-    "id": "lobsters:0f3c075d0ce3",
-    "kind": "article",
-    "source": "lobsters",
-    "title": "a neat trick i found for reusing physical memory",
-    "url": "https://sebsite.pw/w/20260728-cow.html",
-    "excerpt": "31 points · c, programming",
-    "author": "signal-11",
-    "publishedAt": "2026-10-23T08:40:30.984-05:00",
-    "score": 31,
-    "tags": [
-      "c",
-      "programming"
-    ],
-    "labels": [],
-    "mentionsByteveda": false
-  },
-  {
-    "id": "devto:5cece0e8eb3e",
-    "kind": "article",
-    "source": "devto",
-    "title": "I Built a Pixel Hero That Nags Me to Drink Water (and Runs 100% on My Laptop)",
-    "url": "https://dev.to/kumuda/i-built-a-pixel-hero-that-nags-me-to-drink-water-and-runs-100-on-my-laptop-2ilb",
-    "excerpt": "This is a submission for the Hacktoberfest Open-Source AI Challenge Week 3: Slow and Steady ...",
-    "author": "Kumuda ⚔️",
-    "publishedAt": "2026-10-23T13:30:44Z",
-    "score": 48,
-    "tags": [
-      "devchallenge",
-      "hf26challenge",
-      "ai",
-      "opensource"
-    ],
-    "labels": [
-      "ai",
-      "opensource"
-    ],
-    "mentionsByteveda": false
-  },
-  {
-    "id": "lobsters:44b10c0be844",
-    "kind": "article",
-    "source": "lobsters",
-    "title": "Software is slow because of bad design, not slow languages",
-    "url": "https://www.seangoedecke.com/software-is-slow-because-of-bad-design-not-slow-languages/",
-    "excerpt": "53 points · performance",
-    "author": "nrposner",
-    "publishedAt": "2026-10-23T07:58:10.897-05:00",
-    "score": 53,
-    "tags": [
-      "performance"
-    ],
-    "labels": [
-      "performance"
-    ],
-    "mentionsByteveda": false
-  },
-  {
-    "id": "lobsters:3443e9625a4a",
-    "kind": "article",
-    "source": "lobsters",
-    "title": "How close can pure FP get to C?",
-    "url": "https://rtfeldman.com/fp-vs-c",
-    "excerpt": "51 points · performance, programming",
-    "author": "pyfisch",
-    "publishedAt": "2026-10-23T06:37:22.171-05:00",
-    "score": 51,
-    "tags": [
-      "performance",
-      "programming"
-    ],
-    "labels": [
-      "performance"
-    ],
-    "mentionsByteveda": false
-  },
-  {
-    "id": "devto:79dbe64797e9",
-    "kind": "article",
-    "source": "devto",
-    "title": "I let an open model delete 1,242 of my saved articles. On purpose. I feel lighter.",
-    "url": "https://dev.to/sarvar_04/i-let-an-open-model-delete-1242-of-my-saved-articles-on-purpose-i-feel-lighter-l7f",
-    "excerpt": "Unpile is a 100% local read-later triage agent. TabPFN decides which saved articles you will actually read, Gemma writes the digest, offline and free.",
-    "author": "Sarvar Nadaf",
-    "publishedAt": "2026-10-23T10:16:38Z",
-    "score": 27,
-    "tags": [
-      "devchallenge",
-      "hf26challenge",
-      "ai",
-      "opensource"
-    ],
-    "labels": [
-      "ai",
-      "opensource"
-    ],
-    "mentionsByteveda": false
-  },
-  {
-    "id": "lobsters:013cc05c8729",
+    "id": "lobsters:5af9003123f0",
     "kind": "article",
     "source": "lobsters",
     "title": "What are you doing this weekend?",
-    "url": "https://lobste.rs/s/crqz1g/what_are_you_doing_this_weekend",
+    "url": "https://lobste.rs/s/ckfnrp/what_are_you_doing_this_weekend",
     "excerpt": "Feel free to tell what you plan on doing this weekend and even ask for help or feedback.\r\n\r\nPlease keep in mind it’s more than OK to do nothing at all too!",
     "author": "caius",
-    "publishedAt": "2026-10-23T03:43:10.855-05:00",
-    "score": 23,
+    "publishedAt": "2026-12-11T03:42:29.626-06:00",
+    "score": 15,
     "tags": [
       "ask",
       "programming"
@@ -395,312 +376,367 @@
     "mentionsByteveda": false
   },
   {
-    "id": "lobsters:82b057c0cc52",
-    "kind": "article",
-    "source": "lobsters",
-    "title": "Debunking \"Faster than Rust\": Malicious Benchmarks in Tov",
-    "url": "https://blog.fyralabs.com/debunking-faster-than-rust-malicious-benchmarks-in-tov/",
-    "excerpt": "45 points · performance",
-    "author": "ettolrach",
-    "publishedAt": "2026-10-23T02:44:09.224-05:00",
-    "score": 45,
-    "tags": [
-      "performance"
-    ],
-    "labels": [
-      "performance"
-    ],
-    "mentionsByteveda": false
-  },
-  {
-    "id": "rss:Stack Overflow Blog:a19df86ef93a",
-    "kind": "article",
-    "source": "rss",
-    "title": "Rumors of the SaaS demise are greatly exaggerated",
-    "url": "https://stackoverflow.blog/2026/10/23/rumors-of-the-saas-demise-are-greatly-exaggerated/",
-    "excerpt": "Recorded on the floor of LDX3, Ryan chats with Nivia Henry, an engineering leader most recently at Netflix, about the reality of the supposed SaaS apocalypse, the complex calculus of the modern build…",
-    "author": "Phoebe Sajor",
-    "publishedAt": "2026-10-23T07:40:00.000Z",
-    "score": 0,
-    "tags": [
-      "Stack Overflow Blog"
-    ],
-    "labels": [],
-    "mentionsByteveda": false
-  },
-  {
-    "id": "hn:a6fcfe33ab2f",
-    "kind": "article",
-    "source": "hn",
-    "title": "Median product \"lifespan\" has fallen from ~4y down to ~1.5y",
-    "url": "https://news.ycombinator.com/item?id=50204125",
-    "excerpt": "86 points · 32 comments",
-    "author": "stanislavb",
-    "publishedAt": "2026-10-23T03:20:38Z",
-    "score": 86,
-    "tags": [
-      "story",
-      "ask_hn"
-    ],
-    "labels": [],
-    "mentionsByteveda": false
-  },
-  {
-    "id": "lobsters:945777fee246",
-    "kind": "article",
-    "source": "lobsters",
-    "title": "UUIDv7 doesn't have the properties you think it does",
-    "url": "https://alexsci.com/blog/uuidv7-is-weird/",
-    "excerpt": "44 points · distributed, python",
-    "author": "robalex",
-    "publishedAt": "2026-10-22T20:22:17.339-05:00",
-    "score": 44,
-    "tags": [
-      "distributed",
-      "python"
-    ],
-    "labels": [
-      "python"
-    ],
-    "mentionsByteveda": false
-  },
-  {
-    "id": "rss:Hugging Face:6430909168b5",
-    "kind": "article",
-    "source": "rss",
-    "title": "Does Your Model Run on AWS Trainium? Look It Up",
-    "url": "https://huggingface.co/blog/torch-neuronx-model-support",
-    "excerpt": null,
-    "author": "Hugging Face",
-    "publishedAt": "2026-10-23T00:00:00.000Z",
-    "score": 0,
-    "tags": [
-      "Hugging Face"
-    ],
-    "labels": [
-      "ai",
-      "ml"
-    ],
-    "mentionsByteveda": false
-  },
-  {
-    "id": "rss:Hugging Face:95eb6975ad24",
-    "kind": "article",
-    "source": "rss",
-    "title": "Turning Database Grading into RL Rewards: Post-Training Agents with ThinkingBox",
-    "url": "https://huggingface.co/blog/microsoft/thinkingbox-training",
-    "excerpt": null,
-    "author": "Hugging Face",
-    "publishedAt": "2026-10-22T22:24:34.000Z",
-    "score": 0,
-    "tags": [
-      "Hugging Face"
-    ],
-    "labels": [
-      "ai",
-      "ml"
-    ],
-    "mentionsByteveda": false
-  },
-  {
-    "id": "lobsters:2573d3bd310b",
-    "kind": "article",
-    "source": "lobsters",
-    "title": "Docker is weird",
-    "url": "https://codeandcake.dev/posts/2026-10-22-docker-is-weird",
-    "excerpt": "104 points · programming",
-    "author": "nick4",
-    "publishedAt": "2026-10-22T15:09:22.732-05:00",
-    "score": 104,
-    "tags": [
-      "programming"
-    ],
-    "labels": [],
-    "mentionsByteveda": false
-  },
-  {
-    "id": "rss:Stack Overflow Blog:b94797c028a7",
-    "kind": "article",
-    "source": "rss",
-    "title": "The Regression Tests Nobody Writes: Capturing How Software Actually Behaves",
-    "url": "https://stackoverflow.blog/2026/10/22/the-regression-tests-nobody-writes-capturing-how-software-actually-behaves/",
-    "excerpt": null,
-    "author": "Sancharini Panda",
-    "publishedAt": "2026-10-22T19:37:29.000Z",
-    "score": 0,
-    "tags": [
-      "Stack Overflow Blog"
-    ],
-    "labels": [],
-    "mentionsByteveda": false
-  },
-  {
-    "id": "rss:GitHub Blog:fd319a83ade2",
-    "kind": "article",
-    "source": "rss",
-    "title": "How bug bounty sharpens one researcher’s security skills",
-    "url": "https://github.blog/security/how-bug-bounty-sharpens-one-researchers-security-skills/",
-    "excerpt": "As Cybersecurity Awareness Month continues, the GitHub Bug Bounty team is excited to spotlight another top-performing security researcher from the GitHub Security Bug Bounty Program: @r31n ! As home…",
-    "author": "Shilpa Kumari",
-    "publishedAt": "2026-10-22T17:21:30.000Z",
-    "score": 0,
-    "tags": [
-      "GitHub Blog"
-    ],
-    "labels": [],
-    "mentionsByteveda": false
-  },
-  {
-    "id": "lobsters:9310acf8f290",
-    "kind": "article",
-    "source": "lobsters",
-    "title": "I built a garbage collector for Rust (2023)",
-    "url": "https://claytonwramsey.com/blog/dumpster/",
-    "excerpt": "22 points · rust",
-    "author": "abhin4v",
-    "publishedAt": "2026-10-22T09:49:22.131-05:00",
-    "score": 22,
-    "tags": [
-      "rust"
-    ],
-    "labels": [
-      "rust"
-    ],
-    "mentionsByteveda": false
-  },
-  {
-    "id": "rss:Hugging Face:5d118fadbe79",
-    "kind": "article",
-    "source": "rss",
-    "title": "Ensemble forecasting with IBM Granite time-series models",
-    "url": "https://huggingface.co/blog/ibm-research/granite-timeseries-ensemble-r1",
-    "excerpt": null,
-    "author": "Hugging Face",
-    "publishedAt": "2026-10-22T07:51:31.000Z",
-    "score": 0,
-    "tags": [
-      "Hugging Face"
-    ],
-    "labels": [
-      "ai",
-      "ml"
-    ],
-    "mentionsByteveda": false
-  },
-  {
-    "id": "devto:ca9bd7759000",
+    "id": "devto:7f322ab88277",
     "kind": "article",
     "source": "devto",
-    "title": "\"I'm 93% confident\" is a string, not a probability",
-    "url": "https://dev.to/cyclopt_dimitrisk/im-93-confident-is-a-string-not-a-probability-2ndc",
-    "excerpt": "The gap between the demo and the pipeline In the demo, you ask the model to return a...",
-    "author": "Dimitris Kyrkos",
-    "publishedAt": "2026-10-22T06:30:29Z",
-    "score": 25,
+    "title": "Losing a Hackathon Is Cheap: Study the Winners",
+    "url": "https://dev.to/dannwaneri/losing-a-hackathon-is-cheap-study-the-winners-25ig",
+    "excerpt": "On December 10, the winners of the Presage SmartSpectra SDK Challenge were announced, and let's just...",
+    "author": "Daniel Nwaneri",
+    "publishedAt": "2026-12-11T08:58:12Z",
+    "score": 42,
+    "tags": [
+      "hackathon",
+      "ai",
+      "devjournal",
+      "career"
+    ],
+    "labels": [
+      "ai"
+    ],
+    "mentionsByteveda": false
+  },
+  {
+    "id": "rss:Stack Overflow Blog:63d342c96acf",
+    "kind": "article",
+    "source": "rss",
+    "title": "Turning watts into tokens without melting the rack",
+    "url": "https://stackoverflow.blog/2026/12/11/turning-watts-into-tokens-without-melting-the-rack/",
+    "excerpt": "Ryan chats with Mike Freedman, co-founder and CTO at Tiger Data, about why rising rack densities are pushing data centers from air to liquid cooling, how energy bottlenecks and reindustrialization ar…",
+    "author": "Phoebe Sajor",
+    "publishedAt": "2026-12-11T08:40:00.000Z",
+    "score": 0,
+    "tags": [
+      "Stack Overflow Blog"
+    ],
+    "labels": [],
+    "mentionsByteveda": false
+  },
+  {
+    "id": "devto:ebb12d19e704",
+    "kind": "article",
+    "source": "devto",
+    "title": "Why my Mac's memory stopped disappearing into the Docker VM",
+    "url": "https://dev.to/necoz/why-my-macs-memory-stopped-disappearing-into-the-docker-vm-3gn4",
+    "excerpt": "Every Docker setup on a Mac has the same hidden guest: a Linux virtual machine. Your containers don't...",
+    "author": "Manly Beach Labs",
+    "publishedAt": "2026-12-11T07:38:08Z",
+    "score": 36,
+    "tags": [
+      "docker",
+      "linux",
+      "performance"
+    ],
+    "labels": [
+      "devops",
+      "performance"
+    ],
+    "mentionsByteveda": false
+  },
+  {
+    "id": "mastodon:3e468e90f128",
+    "kind": "article",
+    "source": "mastodon",
+    "title": "I learned Pascal and C/C++ in school. I did ASM and C/C++ back in my OS/2 and BeOS days when I wrote graphics card driv…",
+    "url": "https://infosec.exchange/@Kancept/117766402440495881",
+    "excerpt": "I learned Pascal and C/C++ in school. I did ASM and C/C++ back in my OS/2 and BeOS days when I wrote graphics card drivers. Never used them much after that. Lost the skill, really with wont for simpl…",
+    "author": "Kancept",
+    "publishedAt": "2026-12-11T07:04:53.000Z",
+    "score": 10,
+    "tags": [
+      "golang",
+      "programming",
+      "coding"
+    ],
+    "labels": [
+      "go"
+    ],
+    "mentionsByteveda": false
+  },
+  {
+    "id": "rss:Hugging Face:51f2b3cffcab",
+    "kind": "article",
+    "source": "rss",
+    "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+    "url": "https://huggingface.co/blog/training-swarms-part-2",
+    "excerpt": null,
+    "author": "Hugging Face",
+    "publishedAt": "2026-12-11T00:00:00.000Z",
+    "score": 0,
+    "tags": [
+      "Hugging Face"
+    ],
+    "labels": [
+      "ai",
+      "ml"
+    ],
+    "mentionsByteveda": false
+  },
+  {
+    "id": "rss:Hugging Face:347d71f1c41d",
+    "kind": "article",
+    "source": "rss",
+    "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+    "url": "https://huggingface.co/blog/hf-s3ream",
+    "excerpt": null,
+    "author": "Hugging Face",
+    "publishedAt": "2026-12-11T00:00:00.000Z",
+    "score": 0,
+    "tags": [
+      "Hugging Face"
+    ],
+    "labels": [
+      "ai",
+      "ml"
+    ],
+    "mentionsByteveda": false
+  },
+  {
+    "id": "lobsters:0600e5c7af23",
+    "kind": "article",
+    "source": "lobsters",
+    "title": "A 10x faster Hebrew Date algorithm",
+    "url": "https://www.benjoffe.com/fast-hebrew-date",
+    "excerpt": "55 points · c++, performance",
+    "author": "benjoffe",
+    "publishedAt": "2026-12-10T15:14:46.552-06:00",
+    "score": 55,
+    "tags": [
+      "c++",
+      "performance"
+    ],
+    "labels": [
+      "performance"
+    ],
+    "mentionsByteveda": false
+  },
+  {
+    "id": "devto:be9af6a2c0c7",
+    "kind": "article",
+    "source": "devto",
+    "title": "Congrats to the Presage SmartSpectra SDK Challenge Winners!",
+    "url": "https://dev.to/devteam/congrats-to-the-presage-smartspectra-sdk-challenge-winners-563b",
+    "excerpt": "We are excited to announce the winners of the Presage SmartSpectra SDK Challenge! We asked you to...",
+    "author": "Jem",
+    "publishedAt": "2026-12-10T19:42:55Z",
+    "score": 58,
+    "tags": [
+      "presagechallenge",
+      "devchallenge",
+      "ai"
+    ],
+    "labels": [
+      "ai"
+    ],
+    "mentionsByteveda": false
+  },
+  {
+    "id": "rss:Hugging Face:d144f5d457de",
+    "kind": "article",
+    "source": "rss",
+    "title": "The Open Data Behind Nemotron Models",
+    "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+    "excerpt": null,
+    "author": "Hugging Face",
+    "publishedAt": "2026-12-10T19:15:09.000Z",
+    "score": 0,
+    "tags": [
+      "Hugging Face"
+    ],
+    "labels": [
+      "ai",
+      "ml"
+    ],
+    "mentionsByteveda": false
+  },
+  {
+    "id": "rss:Stack Overflow Blog:b81db6e660e7",
+    "kind": "article",
+    "source": "rss",
+    "title": "No Dumb Questions: What is local AI? Isn&#x27;t ChatGPT already on my laptop?",
+    "url": "https://stackoverflow.blog/2026/12/10/no-dumb-questions-local-ai/",
+    "excerpt": "Welcome back to No Dumb Questions, a column where our least technical writer asks technical experts the simple, basic tech questions people are afraid to ask. In this installment, Parth Sareen, a mem…",
+    "author": "Phoebe Sajor",
+    "publishedAt": "2026-12-10T18:00:00.000Z",
+    "score": 0,
+    "tags": [
+      "Stack Overflow Blog"
+    ],
+    "labels": [],
+    "mentionsByteveda": false
+  },
+  {
+    "id": "lobsters:e7f8aafbed00",
+    "kind": "article",
+    "source": "lobsters",
+    "title": "Unpatched critical vulnerabilities in orjson",
+    "url": "https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/",
+    "excerpt": "55 points · python, security",
+    "author": "jo3_l",
+    "publishedAt": "2026-12-10T09:16:49.271-06:00",
+    "score": 55,
+    "tags": [
+      "python",
+      "security"
+    ],
+    "labels": [
+      "python",
+      "security"
+    ],
+    "mentionsByteveda": false
+  },
+  {
+    "id": "rss:Hugging Face:cf110853a2fa",
+    "kind": "article",
+    "source": "rss",
+    "title": "Training the next Olmo with Google Cloud TPUs",
+    "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+    "excerpt": null,
+    "author": "Hugging Face",
+    "publishedAt": "2026-12-10T15:05:52.000Z",
+    "score": 0,
+    "tags": [
+      "Hugging Face"
+    ],
+    "labels": [
+      "ai",
+      "ml"
+    ],
+    "mentionsByteveda": false
+  },
+  {
+    "id": "devto:98f3b71c8cd0",
+    "kind": "article",
+    "source": "devto",
+    "title": "You don't have to want to be a developer to build something anymore 🛠️",
+    "url": "https://dev.to/codenewbie/you-dont-have-to-want-to-be-a-developer-to-build-something-anymore-10ac",
+    "excerpt": "Hi friends! A few weeks ago, I shared that the podcast I learned to code with is back. That I used...",
+    "author": "Lauren Lee👩🏼‍💻",
+    "publishedAt": "2026-12-10T12:21:02Z",
+    "score": 46,
+    "tags": [
+      "vibecoding",
+      "ai",
+      "discuss",
+      "beginners"
+    ],
+    "labels": [
+      "ai"
+    ],
+    "mentionsByteveda": false
+  },
+  {
+    "id": "devto:4e60707ec44f",
+    "kind": "article",
+    "source": "devto",
+    "title": "I'm 13 and I'm building my first C++ app 🥹",
+    "url": "https://dev.to/akhourianmolkumar/im-13-and-im-building-my-first-c-app-1pp3",
+    "excerpt": "Hi everyone!! 👋 I'm Anmol Akhouri, I'm 13 years old, and today I want to tell you something that is...",
+    "author": "Akhouri Anmol Kumar",
+    "publishedAt": "2026-12-10T10:39:05Z",
+    "score": 76,
+    "tags": [
+      "cpp",
+      "showdev",
+      "beginners",
+      "opensource"
+    ],
+    "labels": [
+      "opensource"
+    ],
+    "mentionsByteveda": false
+  },
+  {
+    "id": "devto:7f55e81a9cb2",
+    "kind": "article",
+    "source": "devto",
+    "title": "The 36 Stratagems: Beyond the Final Page",
+    "url": "https://dev.to/thethirdcup/the-36-stratagems-beyond-the-final-page-1cg0",
+    "excerpt": "The 36 Stratagems: Beyond the Final Page An invitation from The Third Cup to readers who...",
+    "author": "xulingfeng",
+    "publishedAt": "2026-12-10T09:36:13Z",
+    "score": 107,
+    "tags": [
+      "discuss",
+      "programming",
+      "ai",
+      "writing"
+    ],
+    "labels": [
+      "ai"
+    ],
+    "mentionsByteveda": false
+  },
+  {
+    "id": "rss:Hugging Face:2a964702e794",
+    "kind": "article",
+    "source": "rss",
+    "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+    "url": "https://huggingface.co/blog/qvac/transcribepsy2",
+    "excerpt": null,
+    "author": "Hugging Face",
+    "publishedAt": "2026-12-10T09:18:08.000Z",
+    "score": 0,
+    "tags": [
+      "Hugging Face"
+    ],
+    "labels": [
+      "ai",
+      "ml"
+    ],
+    "mentionsByteveda": false
+  },
+  {
+    "id": "lobsters:a16be7daaac3",
+    "kind": "article",
+    "source": "lobsters",
+    "title": "PEP 440 Specifiers: A messy abstraction that took >11 years to implement correctly",
+    "url": "https://notatallshaw.dev/specifiers/",
+    "excerpt": "17 points · python",
+    "author": "azhenley",
+    "publishedAt": "2026-12-10T02:14:55.298-06:00",
+    "score": 17,
+    "tags": [
+      "python"
+    ],
+    "labels": [
+      "python"
+    ],
+    "mentionsByteveda": false
+  },
+  {
+    "id": "devto:2ef4ddf67fd2",
+    "kind": "article",
+    "source": "devto",
+    "title": "More Tests, Less Confidence: Unit Testing in the AI Age",
+    "url": "https://dev.to/gramli/more-tests-less-confidence-unit-testing-in-the-ai-age-40gp",
+    "excerpt": "Recently, I've seen a few posts about unit testing in the AI age, and I've also spoken with several...",
+    "author": "Daniel Balcarek",
+    "publishedAt": "2026-12-10T08:02:14Z",
+    "score": 97,
     "tags": [
       "ai",
-      "machinelearning",
+      "testing",
       "programming",
       "discuss"
     ],
     "labels": [
-      "ai",
-      "ml"
-    ],
-    "mentionsByteveda": false
-  },
-  {
-    "id": "devto:b03902bb50d7",
-    "kind": "article",
-    "source": "devto",
-    "title": "Don't Be a Proxy Between Me and Your AI",
-    "url": "https://dev.to/adamthedeveloper/dont-be-a-proxy-between-me-and-your-ai-mcn",
-    "excerpt": "I've had this conversation more times than I'd like to admit. I raise a technical question in a...",
-    "author": "Adam - The Developer ✨",
-    "publishedAt": "2026-10-22T04:31:09Z",
-    "score": 80,
-    "tags": [
-      "ai",
-      "discuss",
-      "career",
-      "programming"
-    ],
-    "labels": [
       "ai"
     ],
     "mentionsByteveda": false
   },
   {
-    "id": "lobsters:226dac1da69c",
+    "id": "lobsters:d57a7acb95d4",
     "kind": "article",
     "source": "lobsters",
-    "title": "Using a lookup-table to correct an approximation",
-    "url": "https://www.corsix.org/content/using-a-lookup-table-to-correct-an-approximation",
-    "excerpt": "39 points · performance",
-    "author": "fanf",
-    "publishedAt": "2026-10-21T23:18:37.037-05:00",
-    "score": 39,
+    "title": "This Month in Redox - November 2026",
+    "url": "https://www.redox-os.org/news/this-month-261130/",
+    "excerpt": "27 points · osdev, rust",
+    "author": "gnafuthegreat",
+    "publishedAt": "2026-12-09T22:19:40.871-06:00",
+    "score": 27,
     "tags": [
-      "performance"
-    ],
-    "labels": [
-      "performance"
-    ],
-    "mentionsByteveda": false
-  },
-  {
-    "id": "devto:7e84dea6e6b7",
-    "kind": "article",
-    "source": "devto",
-    "title": "I Built slothd: A Local-First, Offline-Capable AI Daemon That Patiently Organizes Your Messy Workspace",
-    "url": "https://dev.to/dj29/i-built-slothd-a-local-first-offline-capable-ai-daemon-that-patiently-organizes-your-messy-53e7",
-    "excerpt": "This is a submission for the Hacktoberfest Open-Source AI Challenge Week 3: Slow and Steady 💡...",
-    "author": "Dhruv Jani",
-    "publishedAt": "2026-10-21T21:51:28Z",
-    "score": 79,
-    "tags": [
-      "devchallenge",
-      "hf26challenge",
-      "opensource",
-      "gemma"
-    ],
-    "labels": [
-      "opensource"
-    ],
-    "mentionsByteveda": false
-  },
-  {
-    "id": "devto:92af3af16fa3",
-    "kind": "article",
-    "source": "devto",
-    "title": "AI Made Coding Cheaper. So Why Is Building Software Still So Expensive?",
-    "url": "https://dev.to/harsh2644/ai-made-coding-cheaper-so-why-is-building-software-still-so-expensive-59m",
-    "excerpt": "I can generate a full authentication flow with a database schema, API routes, and unit tests in under...",
-    "author": "Harsh",
-    "publishedAt": "2026-10-21T19:42:55Z",
-    "score": 45,
-    "tags": [
-      "ai",
-      "productivity",
-      "career",
-      "programming"
-    ],
-    "labels": [
-      "ai"
-    ],
-    "mentionsByteveda": false
-  },
-  {
-    "id": "lobsters:a6e49a03626b",
-    "kind": "article",
-    "source": "lobsters",
-    "title": "Google's Rust Style Guide",
-    "url": "https://google.github.io/styleguide/rustguide.html",
-    "excerpt": "53 points · rust",
-    "author": "kaycebasques",
-    "publishedAt": "2026-10-21T14:12:02.416-05:00",
-    "score": 53,
-    "tags": [
+      "osdev",
       "rust"
     ],
     "labels": [
@@ -709,43 +745,24 @@
     "mentionsByteveda": false
   },
   {
-    "id": "rss:Hugging Face:7104bc51c295",
-    "kind": "article",
-    "source": "rss",
-    "title": "NVIDIA Kumo Relational Outperforms Supervised Machine Learning on Relational Data, No Training Required",
-    "url": "https://huggingface.co/blog/nvidia/kumo-relational",
-    "excerpt": null,
-    "author": "Hugging Face",
-    "publishedAt": "2026-10-21T18:26:30.000Z",
-    "score": 0,
-    "tags": [
-      "Hugging Face"
-    ],
-    "labels": [
-      "ai",
-      "ml"
-    ],
-    "mentionsByteveda": false
-  },
-  {
-    "id": "devto:8a04930c01b6",
+    "id": "devto:5a2e4cc878a1",
     "kind": "article",
     "source": "devto",
-    "title": "I Explored Respan Gateway: A Plugin-First, Open-Source LLM Gateway",
-    "url": "https://dev.to/devstackhub/i-explored-respan-gateway-a-plugin-first-open-source-llm-gateway-4d6b",
-    "excerpt": "Every time I connect an application to a new LLM provider, I run into the same problem: how much...",
-    "author": "Dev Stack Hub",
-    "publishedAt": "2026-10-21T17:39:05Z",
-    "score": 29,
+    "title": "I'm officially a WordPress Plugin Developer 🎉🐞",
+    "url": "https://dev.to/necoz/im-officially-a-wordpress-plugin-developer-pk8",
+    "excerpt": "After two blocked accounts, BeeLadybug is finally live on WordPress.org, and I got my Plugin Developer badge 🐝",
+    "author": "Antonio",
+    "publishedAt": "2026-12-09T21:11:18Z",
+    "score": 69,
     "tags": [
-      "ai",
-      "llm",
+      "wordpress",
       "opensource",
-      "discuss"
+      "webdev",
+      "devjournal"
     ],
     "labels": [
-      "ai",
-      "opensource"
+      "opensource",
+      "webdev"
     ],
     "mentionsByteveda": false
   },
@@ -757,8 +774,8 @@
     "url": "https://github.com/public-apis/public-apis",
     "excerpt": "A collective list of free APIs",
     "author": "public-apis",
-    "publishedAt": "2026-10-24T09:30:33Z",
-    "score": 491989,
+    "publishedAt": "2026-12-11T19:46:46Z",
+    "score": 504376,
     "tags": [
       "Python",
       "api",
@@ -789,8 +806,8 @@
     "url": "https://github.com/EbookFoundation/free-programming-books",
     "excerpt": ":books: Freely available programming books",
     "author": "EbookFoundation",
-    "publishedAt": "2026-10-25T00:26:40Z",
-    "score": 400046,
+    "publishedAt": "2026-12-10T03:17:26Z",
+    "score": 403658,
     "tags": [
       "Python",
       "books",
@@ -812,8 +829,8 @@
     "url": "https://github.com/vinta/awesome-python",
     "excerpt": "The definitive list that answers \"I want to do X in Python, which tool should I use?\"",
     "author": "vinta",
-    "publishedAt": "2026-10-22T19:52:53Z",
-    "score": 330138,
+    "publishedAt": "2026-12-10T19:51:30Z",
+    "score": 339522,
     "tags": [
       "Python",
       "awesome",
@@ -836,8 +853,8 @@
     "url": "https://github.com/practical-tutorials/project-based-learning",
     "excerpt": "Curated list of project-based tutorials",
     "author": "practical-tutorials",
-    "publishedAt": "2026-10-19T07:12:30Z",
-    "score": 287894,
+    "publishedAt": "2026-12-07T06:42:19Z",
+    "score": 291393,
     "tags": [
       "Python",
       "beginner-project",
@@ -864,8 +881,8 @@
     "url": "https://github.com/NousResearch/hermes-agent",
     "excerpt": "The agent that grows with you",
     "author": "NousResearch",
-    "publishedAt": "2026-10-25T11:16:17Z",
-    "score": 256910,
+    "publishedAt": "2026-12-12T05:46:42Z",
+    "score": 270757,
     "tags": [
       "Python",
       "ai",
@@ -896,8 +913,8 @@
     "url": "https://github.com/TheAlgorithms/Python",
     "excerpt": "All Algorithms implemented in Python",
     "author": "TheAlgorithms",
-    "publishedAt": "2026-10-20T05:01:26Z",
-    "score": 225510,
+    "publishedAt": "2026-12-08T10:48:34Z",
+    "score": 226763,
     "tags": [
       "Python",
       "algorithm",
@@ -928,8 +945,8 @@
     "url": "https://github.com/yt-dlp/yt-dlp",
     "excerpt": "A feature-rich command-line audio/video downloader",
     "author": "yt-dlp",
-    "publishedAt": "2026-10-23T15:18:53Z",
-    "score": 201774,
+    "publishedAt": "2026-12-12T00:27:21Z",
+    "score": 214787,
     "tags": [
       "Python",
       "cli",
@@ -953,8 +970,8 @@
     "url": "https://github.com/ultraworkers/claw-code",
     "excerpt": "An agent-managed museum exhibit, built in Rust with Gajae-Code / LazyCodex — developed and maintained with no human intervention.",
     "author": "ultraworkers",
-    "publishedAt": "2026-10-23T14:02:42Z",
-    "score": 195062,
+    "publishedAt": "2026-12-12T04:16:54Z",
+    "score": 194616,
     "tags": [
       "Rust"
     ],
@@ -964,53 +981,41 @@
     "mentionsByteveda": false
   },
   {
-    "id": "github-trending:13faaaa41c52",
+    "id": "github-trending:93c8a2e1b159",
     "kind": "trending",
     "source": "github",
-    "title": "microsoft/markitdown",
-    "url": "https://github.com/microsoft/markitdown",
-    "excerpt": "Python tool for converting files and office documents to Markdown.",
-    "author": "microsoft",
-    "publishedAt": "2026-10-23T17:04:06Z",
-    "score": 192052,
+    "title": "Significant-Gravitas/AutoGPT",
+    "url": "https://github.com/Significant-Gravitas/AutoGPT",
+    "excerpt": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
+    "author": "Significant-Gravitas",
+    "publishedAt": "2026-12-12T05:44:24Z",
+    "score": 188465,
     "tags": [
       "Python",
-      "autogen",
-      "autogen-extension",
-      "langchain",
-      "markdown",
-      "microsoft-office",
+      "agentic-ai",
+      "agentic-workflow",
+      "agents",
+      "ai",
+      "ai-agent-builder",
+      "ai-agents",
+      "artificial-intelligence",
+      "automation",
+      "autonomous-agents",
+      "claude",
+      "gpt",
+      "llm",
+      "mcp",
+      "mcp-client",
+      "n8n-alternative",
+      "no-code",
       "openai",
-      "pdf"
+      "python",
+      "self-hosted",
+      "workflow-automation"
     ],
     "labels": [
-      "python"
-    ],
-    "mentionsByteveda": false
-  },
-  {
-    "id": "github-trending:62b6ffe90df0",
-    "kind": "trending",
-    "source": "github",
-    "title": "clash-verge-rev/clash-verge-rev",
-    "url": "https://github.com/clash-verge-rev/clash-verge-rev",
-    "excerpt": "A modern GUI client based on Tauri, designed to run in Windows, macOS and Linux for tailored proxy experience",
-    "author": "clash-verge-rev",
-    "publishedAt": "2026-10-25T10:25:20Z",
-    "score": 153736,
-    "tags": [
-      "Rust",
-      "clash",
-      "clash-meta",
-      "clash-verge",
-      "linux",
-      "mac",
-      "mihomo",
-      "tauri-app",
-      "windows"
-    ],
-    "labels": [
-      "rust"
+      "python",
+      "ai"
     ],
     "mentionsByteveda": false
   },
@@ -1020,24 +1025,23 @@
     "source": "github",
     "title": "farion1231/cc-switch",
     "url": "https://github.com/farion1231/cc-switch",
-    "excerpt": "A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode, OpenClaw, Grok Build & Hermes Agent. Only official website: ccswitch.io",
+    "excerpt": "A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io",
     "author": "farion1231",
-    "publishedAt": "2026-10-25T11:00:49Z",
-    "score": 148485,
+    "publishedAt": "2026-12-12T03:37:49Z",
+    "score": 160598,
     "tags": [
       "Rust",
       "ai-tools",
       "claude-code",
       "codex",
+      "deepseek-harness",
       "desktop-app",
       "grok",
       "grokbuild",
       "hermes",
-      "hermes-agent",
+      "kimi-code",
       "mcp",
       "open-source",
-      "openclaw",
-      "openclaw-ui",
       "opencode",
       "pi",
       "provider-management",
@@ -1061,8 +1065,8 @@
     "url": "https://github.com/openai/codex",
     "excerpt": "Lightweight coding agent that runs in your terminal",
     "author": "openai",
-    "publishedAt": "2026-10-23T18:51:12Z",
-    "score": 130844,
+    "publishedAt": "2026-12-12T04:48:21Z",
+    "score": 137996,
     "tags": [
       "Rust"
     ],
@@ -1079,8 +1083,8 @@
     "url": "https://github.com/rustdesk/rustdesk",
     "excerpt": "An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.",
     "author": "rustdesk",
-    "publishedAt": "2026-10-24T09:28:24Z",
-    "score": 126918,
+    "publishedAt": "2026-12-12T05:44:22Z",
+    "score": 134733,
     "tags": [
       "Rust",
       "android",
@@ -1109,6 +1113,30 @@
     "mentionsByteveda": false
   },
   {
+    "id": "github-trending:03b9e747cebe",
+    "kind": "trending",
+    "source": "github",
+    "title": "pbakaus/impeccable",
+    "url": "https://github.com/pbakaus/impeccable",
+    "excerpt": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+    "author": "pbakaus",
+    "publishedAt": "2026-12-12T05:03:51Z",
+    "score": 125521,
+    "tags": [
+      "Rust",
+      "agent-skills",
+      "ai",
+      "anti-slop",
+      "design",
+      "slop"
+    ],
+    "labels": [
+      "rust",
+      "ai"
+    ],
+    "mentionsByteveda": false
+  },
+  {
     "id": "github-trending:b7e4f385e44a",
     "kind": "trending",
     "source": "github",
@@ -1116,8 +1144,8 @@
     "url": "https://github.com/rust-lang/rust",
     "excerpt": "Empowering everyone to build reliable and efficient software.",
     "author": "rust-lang",
-    "publishedAt": "2026-10-25T10:36:58Z",
-    "score": 120768,
+    "publishedAt": "2026-12-12T04:15:23Z",
+    "score": 122531,
     "tags": [
       "Rust",
       "compiler",
@@ -1137,14 +1165,16 @@
     "url": "https://github.com/tauri-apps/tauri",
     "excerpt": "Build smaller, faster, and more secure desktop and mobile applications with a web frontend.",
     "author": "tauri-apps",
-    "publishedAt": "2026-10-25T10:25:50Z",
-    "score": 112175,
+    "publishedAt": "2026-12-11T20:32:07Z",
+    "score": 113560,
     "tags": [
       "Rust",
-      "desktop-app",
+      "app-framework",
+      "cross-platform",
+      "desktop",
+      "gui",
       "high-performance",
-      "mobile-app",
-      "native-app",
+      "mobile",
       "rust",
       "web-frontend",
       "webview"
@@ -1163,8 +1193,8 @@
     "url": "https://github.com/denoland/deno",
     "excerpt": "A modern runtime for JavaScript and TypeScript.",
     "author": "denoland",
-    "publishedAt": "2026-10-25T10:46:26Z",
-    "score": 108753,
+    "publishedAt": "2026-12-11T09:01:47Z",
+    "score": 109115,
     "tags": [
       "Rust",
       "deno",
@@ -1186,8 +1216,8 @@
     "url": "https://github.com/NationalSecurityAgency/ghidra",
     "excerpt": "Ghidra is a software reverse engineering (SRE) framework",
     "author": "NationalSecurityAgency",
-    "publishedAt": "2026-10-22T13:16:26Z",
-    "score": 94115,
+    "publishedAt": "2026-12-11T20:07:01Z",
+    "score": 102801,
     "tags": [
       "Java",
       "disassembler",
@@ -1207,8 +1237,8 @@
     "url": "https://github.com/spring-projects/spring-boot",
     "excerpt": "Spring Boot helps you to create Spring-powered, production-grade applications and services with absolute minimum fuss.",
     "author": "spring-projects",
-    "publishedAt": "2026-10-23T14:37:05Z",
-    "score": 81776,
+    "publishedAt": "2026-12-11T04:50:12Z",
+    "score": 81904,
     "tags": [
       "Java",
       "framework",
